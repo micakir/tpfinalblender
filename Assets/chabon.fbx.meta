@@ -1,0 +1,1255 @@
+fileFormatVersion: 2
+guid: 164f4f22f7819894f9e218ab459265f1
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: //RootNode
+    100002: Cube.001
+    100004: ORG-f_index.01.L
+    100006: ORG-f_index.01.R
+    100008: ORG-f_index.02.L
+    100010: ORG-f_index.02.L_end
+    100012: ORG-f_index.02.L_end_end
+    100014: ORG-f_index.02.R
+    100016: ORG-f_index.02.R_end
+    100018: ORG-f_index.02.R_end_end
+    100020: ORG-f_middle.01.L
+    100022: ORG-f_middle.01.R
+    100024: ORG-f_middle.02.L
+    100026: ORG-f_middle.02.L_end
+    100028: ORG-f_middle.02.L_end_end
+    100030: ORG-f_middle.02.R
+    100032: ORG-f_middle.02.R_end
+    100034: ORG-f_middle.02.R_end_end
+    100036: ORG-f_pinky.01.L
+    100038: ORG-f_pinky.01.R
+    100040: ORG-f_pinky.02.L
+    100042: ORG-f_pinky.02.L_end
+    100044: ORG-f_pinky.02.L_end_end
+    100046: ORG-f_pinky.02.R
+    100048: ORG-f_pinky.02.R_end
+    100050: ORG-f_pinky.02.R_end_end
+    100052: ORG-f_ring.01.L
+    100054: ORG-f_ring.01.R
+    100056: ORG-f_ring.02.L
+    100058: ORG-f_ring.02.L_end
+    100060: ORG-f_ring.02.L_end_end
+    100062: ORG-f_ring.02.R
+    100064: ORG-f_ring.02.R_end
+    100066: ORG-f_ring.02.R_end_end
+    100068: ORG-face
+    100070: ORG-face_end
+    100072: ORG-face_end_end
+    100074: ORG-foot.L
+    100076: ORG-foot.R
+    100078: ORG-forearm.L
+    100080: ORG-forearm.R
+    100082: ORG-hand.L
+    100084: ORG-hand.R
+    100086: ORG-heel.02.L
+    100088: ORG-heel.02.L_end
+    100090: ORG-heel.02.L_end_end
+    100092: ORG-heel.02.R
+    100094: ORG-heel.02.R_end
+    100096: ORG-heel.02.R_end_end
+    100098: ORG-palm.01.L
+    100100: ORG-palm.01.R
+    100102: ORG-palm.02.L
+    100104: ORG-palm.02.R
+    100106: ORG-palm.03.L
+    100108: ORG-palm.03.R
+    100110: ORG-palm.04.L
+    100112: ORG-palm.04.R
+    100114: ORG-pelvis.L
+    100116: ORG-pelvis.L_end
+    100118: ORG-pelvis.L_end_end
+    100120: ORG-pelvis.R
+    100122: ORG-pelvis.R_end
+    100124: ORG-pelvis.R_end_end
+    100126: ORG-shin.L
+    100128: ORG-shin.R
+    100130: ORG-shoulder.L
+    100132: ORG-shoulder.R
+    100134: ORG-spine
+    100136: ORG-spine.001
+    100138: ORG-spine.002
+    100140: ORG-spine.003
+    100142: ORG-spine.004
+    100144: ORG-spine.005
+    100146: ORG-spine.006
+    100148: ORG-thigh.L
+    100150: ORG-thigh.R
+    100152: ORG-thumb.01.L
+    100154: ORG-thumb.01.R
+    100156: ORG-thumb.02.L
+    100158: ORG-thumb.02.R
+    100160: ORG-thumb.03.L
+    100162: ORG-thumb.03.L_end
+    100164: ORG-thumb.03.L_end_end
+    100166: ORG-thumb.03.R
+    100168: ORG-thumb.03.R_end
+    100170: ORG-thumb.03.R_end_end
+    100172: ORG-toe.L
+    100174: ORG-toe.L_end
+    100176: ORG-toe.L_end_end
+    100178: ORG-toe.R
+    100180: ORG-toe.R_end
+    100182: ORG-toe.R_end_end
+    100184: ORG-upper_arm.L
+    100186: ORG-upper_arm.R
+    100188: rig
+    400000: //RootNode
+    400002: Cube.001
+    400004: ORG-f_index.01.L
+    400006: ORG-f_index.01.R
+    400008: ORG-f_index.02.L
+    400010: ORG-f_index.02.L_end
+    400012: ORG-f_index.02.L_end_end
+    400014: ORG-f_index.02.R
+    400016: ORG-f_index.02.R_end
+    400018: ORG-f_index.02.R_end_end
+    400020: ORG-f_middle.01.L
+    400022: ORG-f_middle.01.R
+    400024: ORG-f_middle.02.L
+    400026: ORG-f_middle.02.L_end
+    400028: ORG-f_middle.02.L_end_end
+    400030: ORG-f_middle.02.R
+    400032: ORG-f_middle.02.R_end
+    400034: ORG-f_middle.02.R_end_end
+    400036: ORG-f_pinky.01.L
+    400038: ORG-f_pinky.01.R
+    400040: ORG-f_pinky.02.L
+    400042: ORG-f_pinky.02.L_end
+    400044: ORG-f_pinky.02.L_end_end
+    400046: ORG-f_pinky.02.R
+    400048: ORG-f_pinky.02.R_end
+    400050: ORG-f_pinky.02.R_end_end
+    400052: ORG-f_ring.01.L
+    400054: ORG-f_ring.01.R
+    400056: ORG-f_ring.02.L
+    400058: ORG-f_ring.02.L_end
+    400060: ORG-f_ring.02.L_end_end
+    400062: ORG-f_ring.02.R
+    400064: ORG-f_ring.02.R_end
+    400066: ORG-f_ring.02.R_end_end
+    400068: ORG-face
+    400070: ORG-face_end
+    400072: ORG-face_end_end
+    400074: ORG-foot.L
+    400076: ORG-foot.R
+    400078: ORG-forearm.L
+    400080: ORG-forearm.R
+    400082: ORG-hand.L
+    400084: ORG-hand.R
+    400086: ORG-heel.02.L
+    400088: ORG-heel.02.L_end
+    400090: ORG-heel.02.L_end_end
+    400092: ORG-heel.02.R
+    400094: ORG-heel.02.R_end
+    400096: ORG-heel.02.R_end_end
+    400098: ORG-palm.01.L
+    400100: ORG-palm.01.R
+    400102: ORG-palm.02.L
+    400104: ORG-palm.02.R
+    400106: ORG-palm.03.L
+    400108: ORG-palm.03.R
+    400110: ORG-palm.04.L
+    400112: ORG-palm.04.R
+    400114: ORG-pelvis.L
+    400116: ORG-pelvis.L_end
+    400118: ORG-pelvis.L_end_end
+    400120: ORG-pelvis.R
+    400122: ORG-pelvis.R_end
+    400124: ORG-pelvis.R_end_end
+    400126: ORG-shin.L
+    400128: ORG-shin.R
+    400130: ORG-shoulder.L
+    400132: ORG-shoulder.R
+    400134: ORG-spine
+    400136: ORG-spine.001
+    400138: ORG-spine.002
+    400140: ORG-spine.003
+    400142: ORG-spine.004
+    400144: ORG-spine.005
+    400146: ORG-spine.006
+    400148: ORG-thigh.L
+    400150: ORG-thigh.R
+    400152: ORG-thumb.01.L
+    400154: ORG-thumb.01.R
+    400156: ORG-thumb.02.L
+    400158: ORG-thumb.02.R
+    400160: ORG-thumb.03.L
+    400162: ORG-thumb.03.L_end
+    400164: ORG-thumb.03.L_end_end
+    400166: ORG-thumb.03.R
+    400168: ORG-thumb.03.R_end
+    400170: ORG-thumb.03.R_end_end
+    400172: ORG-toe.L
+    400174: ORG-toe.L_end
+    400176: ORG-toe.L_end_end
+    400178: ORG-toe.R
+    400180: ORG-toe.R_end
+    400182: ORG-toe.R_end_end
+    400184: ORG-upper_arm.L
+    400186: ORG-upper_arm.R
+    400188: rig
+    2100000: Material
+    2100002: jeans.003
+    2100004: piel.003
+    2100006: pelo.003
+    4300000: Cube.001
+    7400000: rig|rig|rig|rigAction
+    9500000: //RootNode
+    13700000: Cube.001
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: dc4db3744763a844aa43adbf025b13b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: jeans.003
+    second: {fileID: 2100000, guid: 249119f3a559bc74cbe812a29a3eab78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pelo.003
+    second: {fileID: 2100000, guid: 237d8da0e01206f4bbb269f125fb052d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: piel.003
+    second: {fileID: 2100000, guid: d4a08acb9bc314c4b80f61d76a923408, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: caraypiel
+    second: {fileID: 2800000, guid: 7ccc396ea55c63f4f8bd1e92bb0b462e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: gray-textile-texture
+    second: {fileID: 2800000, guid: 1cde13a5d8831bb4abbe9f760c45ccff, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: jeans
+    second: {fileID: 2800000, guid: 02efaed2e7631764cb3e78178d4be53d, type: 3}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: rig|rig|rig|rigAction
+      takeName: rig|rig|rig|rigAction
+      firstFrame: 0
+      lastFrame: 27
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 0.01
+    hasPreviousCalculatedGlobalScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human:
+    - boneName: ORG-spine
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-thigh.L
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-thigh.R
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-shin.L
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-shin.R
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-foot.L
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-foot.R
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-spine.001
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-spine.002
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-spine.004
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-spine.005
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-shoulder.L
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-shoulder.R
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-upper_arm.L
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-upper_arm.R
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-forearm.L
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-forearm.R
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-hand.L
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-hand.R
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-toe.L
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-toe.R
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-face
+      humanName: LeftEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-thumb.01.L
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-thumb.02.L
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-thumb.03.L
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_index.01.L
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_index.02.L
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_index.02.L_end
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_middle.01.L
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_middle.02.L
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_middle.02.L_end
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_ring.01.L
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_ring.02.L
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_ring.02.L_end
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_pinky.01.L
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_pinky.02.L
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_pinky.02.L_end
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-thumb.01.R
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-thumb.02.R
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-thumb.03.R
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_index.01.R
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_index.02.R
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_index.02.R_end
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_middle.01.R
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_middle.02.R
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_middle.02.R_end
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_ring.01.R
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_ring.02.R
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_ring.02.R_end
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_pinky.01.R
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_pinky.02.R
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-f_pinky.02.R_end
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ORG-spine.003
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: chabon(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: rig
+      parentName: chabon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071069, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: ORG-spine
+      parentName: rig
+      position: {x: 0.000000590682, y: 0.000011459589, z: 0.010248587}
+      rotation: {x: 0.79045045, y: -0.00054542796, z: -0.0004226621, w: 0.6125256}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1}
+    - name: ORG-spine.001
+      parentName: ORG-spine
+      position: {x: 1.0764465e-11, y: 0.00152219, z: 0.000000006700536}
+      rotation: {x: -0.064468786, y: -0.00000011920929, z: -0, w: 0.9979198}
+      scale: {x: 0.9999999, y: 0.99999946, z: 0.99999946}
+    - name: ORG-spine.002
+      parentName: ORG-spine.001
+      position: {x: 4.4645898e-13, y: 0.0013663674, z: 5.1562483e-11}
+      rotation: {x: -0.077466115, y: -0.000000002874152, z: 0.0000000389327, w: 0.99699503}
+      scale: {x: 1.0000008, y: 1.0000001, z: 1.0000006}
+    - name: ORG-spine.003
+      parentName: ORG-spine.002
+      position: {x: 8.144019e-13, y: 0.001728876, z: -5.6607084e-12}
+      rotation: {x: 0.0016328392, y: 0.0000001179877, z: 0.000000016678088, w: 0.99999875}
+      scale: {x: 0.9999998, y: 1.0000001, z: 1}
+    - name: ORG-spine.004
+      parentName: ORG-spine.003
+      position: {x: -4.1842083e-13, y: 0.0019257847, z: 0.000000017164403}
+      rotation: {x: 0.2017261, y: -0.00000015775456, z: 0.000000008417985, w: 0.97944206}
+      scale: {x: 1, y: 0.9999996, z: 1.0000002}
+    - name: ORG-spine.005
+      parentName: ORG-spine.004
+      position: {x: -6.021894e-13, y: 0.00066163077, z: 4.0247855e-10}
+      rotation: {x: -0.09485149, y: -0.000000023869395, z: 0.000000015929528, w: 0.99549145}
+      scale: {x: 1.0000005, y: 0.99999976, z: 0.99999994}
+    - name: ORG-spine.006
+      parentName: ORG-spine.005
+      position: {x: -8.711376e-13, y: 0.0006270121, z: 6.6776146e-10}
+      rotation: {x: -0.093709454, y: 0.00000006478252, z: -0.000000010697017, w: 0.99559957}
+      scale: {x: 0.9999999, y: 0.9999997, z: 0.9999995}
+    - name: ORG-face
+      parentName: ORG-spine.006
+      position: {x: -8.607781e-14, y: 2.4975669e-11, z: 1.550928e-11}
+      rotation: {x: 0.000000029802308, y: -0.00000003331501, z: 0.000000025816028,
+        w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000005}
+    - name: ORG-face_end
+      parentName: ORG-face
+      position: {x: -8.362033e-13, y: 0.00091200054, z: 1.1008251e-11}
+      rotation: {x: -0, y: -0, z: -7.8349176e-16, w: 1}
+      scale: {x: 1, y: 0.9999998, z: 0.99999994}
+    - name: ORG-face_end_end
+      parentName: ORG-face_end
+      position: {x: -0, y: 0.00091199874, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-shoulder.L
+      parentName: ORG-spine.003
+      position: {x: -0.00018300967, y: 0.0013722155, z: 0.0007825265}
+      rotation: {x: -0.56139684, y: 0.41576052, z: 0.39906925, w: 0.5939027}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-upper_arm.L
+      parentName: ORG-shoulder.L
+      position: {x: -0.000053710497, y: 0.00193229, z: -0.00022995383}
+      rotation: {x: -0.09699949, y: 0.70140004, z: -0.14501667, w: -0.69108564}
+      scale: {x: 1.0000002, y: 1.0000013, z: 1.0000008}
+    - name: ORG-forearm.L
+      parentName: ORG-upper_arm.L
+      position: {x: -7.4505804e-11, y: 0.0030137035, z: -1.0593794e-10}
+      rotation: {x: -0.030264847, y: 0.14360888, z: -0.013027185, w: -0.98908585}
+      scale: {x: 1.0000008, y: 1.0000008, z: 1.0000005}
+    - name: ORG-hand.L
+      parentName: ORG-forearm.L
+      position: {x: -5.750917e-10, y: 0.0028042486, z: -4.8894434e-11}
+      rotation: {x: -0.012411359, y: 0.020711318, z: 0.027849367, w: 0.9993205}
+      scale: {x: 1.0000004, y: 1.0000014, z: 1.0000006}
+    - name: ORG-palm.01.L
+      parentName: ORG-hand.L
+      position: {x: 0.000048210295, y: 0.00030245638, z: 0.0003501731}
+      rotation: {x: 0.058883894, y: -0.7513071, z: -0.07480014, w: 0.65305066}
+      scale: {x: 1.0000006, y: 1.0000002, z: 0.9999993}
+    - name: ORG-f_index.01.L
+      parentName: ORG-palm.01.L
+      position: {x: -0.000010586034, y: 0.00073562755, z: -0.000013314521}
+      rotation: {x: -0.023856033, y: -0.007173417, z: 0.009233082, w: 0.9996471}
+      scale: {x: 1.0000012, y: 1.0000006, z: 0.9999998}
+    - name: ORG-f_index.02.L
+      parentName: ORG-f_index.01.L
+      position: {x: -6.519258e-11, y: 0.00045039825, z: 1.6298145e-10}
+      rotation: {x: 0.039658662, y: 0.024400573, z: -0.002327651, w: 0.9989127}
+      scale: {x: 1.0000011, y: 1.0000014, z: 1.0000001}
+    - name: ORG-f_index.02.L_end
+      parentName: ORG-f_index.02.L
+      position: {x: -9.3132255e-12, y: 0.00028223576, z: -8.381903e-11}
+      rotation: {x: 0.000012718134, y: 0.00000038370467, z: 0.00006538137, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: ORG-f_index.02.L_end_end
+      parentName: ORG-f_index.02.L_end
+      position: {x: -0, y: 0.00028222936, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-thumb.01.L
+      parentName: ORG-palm.01.L
+      position: {x: 0.00020015237, y: -0.00013150959, z: -0.000058304486}
+      rotation: {x: -0.29913095, y: -0.7133883, z: -0.032373894, w: 0.63289005}
+      scale: {x: 1.0000013, y: 1.000001, z: 1.0000012}
+    - name: ORG-thumb.02.L
+      parentName: ORG-thumb.01.L
+      position: {x: -3.4458936e-10, y: 0.0004148484, z: 7.4505804e-11}
+      rotation: {x: -0.009652058, y: 0.0436101, z: -0.037240826, w: 0.99830765}
+      scale: {x: 1.0000007, y: 1.0000015, z: 1.0000011}
+    - name: ORG-thumb.03.L
+      parentName: ORG-thumb.02.L
+      position: {x: 1.11758706e-10, y: 0.00032996066, z: -4.6566126e-11}
+      rotation: {x: 0.00870822, y: -0.007821814, z: -0.03444261, w: 0.99933815}
+      scale: {x: 1.0000001, y: 1.0000007, z: 1.000001}
+    - name: ORG-thumb.03.L_end
+      parentName: ORG-thumb.03.L
+      position: {x: -2.7532224e-10, y: 0.000207914, z: 6.984919e-11}
+      rotation: {x: 0.00009612363, y: -0.00000024586907, z: 0.000017816514, w: 1}
+      scale: {x: 0.9999999, y: 0.9999996, z: 0.9999996}
+    - name: ORG-thumb.03.L_end_end
+      parentName: ORG-thumb.03.L_end
+      position: {x: -0, y: 0.00020790093, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-palm.02.L
+      parentName: ORG-hand.L
+      position: {x: 0.00007332319, y: 0.00038643266, z: 0.000047342368}
+      rotation: {x: 0.026313365, y: -0.72417015, z: -0.047074884, w: 0.6875095}
+      scale: {x: 1.0000004, y: 0.9999995, z: 1}
+    - name: ORG-f_middle.01.L
+      parentName: ORG-palm.02.L
+      position: {x: 0.000002448816, y: 0.0006808198, z: -0.000012215397}
+      rotation: {x: -0.088067874, y: -0.03212245, z: 0.018990861, w: 0.99541533}
+      scale: {x: 1.0000008, y: 1.0000001, z: 1}
+    - name: ORG-f_middle.02.L
+      parentName: ORG-f_middle.01.L
+      position: {x: -1.16415315e-11, y: 0.00047181084, z: 2.2584572e-10}
+      rotation: {x: 0.019674037, y: 0.0013338426, z: 0.03486032, w: 0.99919766}
+      scale: {x: 0.9999999, y: 1.0000001, z: 0.9999999}
+    - name: ORG-f_middle.02.L_end
+      parentName: ORG-f_middle.02.L
+      position: {x: -9.3132255e-12, y: 0.0003430885, z: 1.5250406e-10}
+      rotation: {x: -0.00001737847, y: -0.00000018370329, z: 0.000058879075, w: 1}
+      scale: {x: 0.9999998, y: 0.9999997, z: 0.99999994}
+    - name: ORG-f_middle.02.L_end_end
+      parentName: ORG-f_middle.02.L_end
+      position: {x: -0, y: 0.00034309475, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-palm.03.L
+      parentName: ORG-hand.L
+      position: {x: 0.00006866012, y: 0.00037317604, z: -0.000108202425}
+      rotation: {x: -0.026489127, y: -0.6735619, z: -0.009954075, w: 0.7385889}
+      scale: {x: 1.0000011, y: 1.0000001, z: 0.9999997}
+    - name: ORG-f_ring.01.L
+      parentName: ORG-palm.03.L
+      position: {x: 0.000011483201, y: 0.00072511967, z: 0.000028110526}
+      rotation: {x: -0.037494194, y: 0.02816348, z: 0.009452467, w: 0.9988552}
+      scale: {x: 0.99999964, y: 1, z: 1.0000002}
+    - name: ORG-f_ring.02.L
+      parentName: ORG-f_ring.01.L
+      position: {x: 2.5902409e-11, y: 0.0004441333, z: -2.6542693e-10}
+      rotation: {x: 0.033180397, y: 0.013518226, z: 0.023088405, w: 0.9990912}
+      scale: {x: 0.99999994, y: 1.0000001, z: 0.99999946}
+    - name: ORG-f_ring.02.L_end
+      parentName: ORG-f_ring.02.L
+      position: {x: -7.916242e-11, y: 0.00031801022, z: -9.778887e-11}
+      rotation: {x: 0.000022605054, y: -0.000000111758666, z: 0.000063043706, w: 1}
+      scale: {x: 0.99999964, y: 0.9999993, z: 1}
+    - name: ORG-f_ring.02.L_end_end
+      parentName: ORG-f_ring.02.L_end
+      position: {x: -0, y: 0.00031801098, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-palm.04.L
+      parentName: ORG-hand.L
+      position: {x: 0.000047661964, y: 0.00033872007, z: -0.0002576589}
+      rotation: {x: -0.06120689, y: -0.64390826, z: 0.043950226, w: 0.7613831}
+      scale: {x: 0.99999976, y: 0.9999989, z: 0.99999964}
+    - name: ORG-f_pinky.01.L
+      parentName: ORG-palm.04.L
+      position: {x: 0.000005500689, y: 0.0007502602, z: 0.000008360196}
+      rotation: {x: -0.0586477, y: 0.038592495, z: -0.07220062, w: 0.9949162}
+      scale: {x: 0.9999993, y: 0.99999976, z: 1.0000002}
+    - name: ORG-f_pinky.02.L
+      parentName: ORG-f_pinky.01.L
+      position: {x: 5.820766e-11, y: 0.00020255498, z: 2.9802322e-10}
+      rotation: {x: 0.03452773, y: -0.004816291, z: 0.02126146, w: 0.99916595}
+      scale: {x: 1.0000017, y: 1.0000011, z: 1.0000002}
+    - name: ORG-f_pinky.02.L_end
+      parentName: ORG-f_pinky.02.L
+      position: {x: 4.1909514e-11, y: 0.00018079093, z: -6.519258e-11}
+      rotation: {x: -0.00004955379, y: 0.000000062864245, z: -0.000012027356, w: 1}
+      scale: {x: 1.0000004, y: 1.0000006, z: 1}
+    - name: ORG-f_pinky.02.L_end_end
+      parentName: ORG-f_pinky.02.L_end
+      position: {x: -0, y: 0.00018079589, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-shoulder.R
+      parentName: ORG-spine.003
+      position: {x: 0.00018299135, y: 0.0013722167, z: 0.0007825263}
+      rotation: {x: 0.5651361, y: 0.40976533, z: 0.40112677, w: -0.5931365}
+      scale: {x: 1.0000011, y: 1.0000007, z: 1.0000007}
+    - name: ORG-upper_arm.R
+      parentName: ORG-shoulder.R
+      position: {x: 0.00005549875, y: 0.0019559017, z: -0.00017190287}
+      rotation: {x: 0.10637065, y: 0.7156287, z: -0.14000714, w: 0.6759874}
+      scale: {x: 0.9999999, y: 1.0000005, z: 1}
+    - name: ORG-forearm.R
+      parentName: ORG-upper_arm.R
+      position: {x: 2.0023434e-10, y: 0.002932589, z: 1.3969838e-11}
+      rotation: {x: -0.029423073, y: -0.13766733, z: 0.012389729, w: -0.9899639}
+      scale: {x: 1.0000008, y: 1.0000021, z: 1.0000012}
+    - name: ORG-hand.R
+      parentName: ORG-forearm.R
+      position: {x: -3.5157427e-10, y: 0.0025542348, z: -3.72529e-10}
+      rotation: {x: -0.06890499, y: 0.053157713, z: -0.077073164, w: 0.9932201}
+      scale: {x: 1.0000005, y: 1.0000008, z: 1.0000005}
+    - name: ORG-palm.01.R
+      parentName: ORG-hand.R
+      position: {x: -0.00008917734, y: 0.0005693257, z: 0.0002453915}
+      rotation: {x: -0.022189073, y: 0.70758986, z: 0.054439787, w: 0.7041737}
+      scale: {x: 0.9999998, y: 1.0000002, z: 1.0000006}
+    - name: ORG-f_index.01.R
+      parentName: ORG-palm.01.R
+      position: {x: -0.000022139677, y: 0.00070045976, z: 0.0000073334245}
+      rotation: {x: -0.0769136, y: 0.026863059, z: 0.050396, w: 0.99540097}
+      scale: {x: 1.0000002, y: 1, z: 1.0000005}
+    - name: ORG-f_index.02.R
+      parentName: ORG-f_index.01.R
+      position: {x: 6.7520885e-11, y: 0.00045049112, z: -6.3329936e-10}
+      rotation: {x: 0.039018553, y: -0.0212039, z: 0.00728934, w: 0.9989869}
+      scale: {x: 1, y: 1.0000013, z: 1.0000007}
+    - name: ORG-f_index.02.R_end
+      parentName: ORG-f_index.02.R
+      position: {x: -6.7520885e-11, y: 0.00028217622, z: -1.816079e-10}
+      rotation: {x: -0.000020906324, y: 0.00000006332992, z: 0.000063719795, w: 1}
+      scale: {x: 1.0000001, y: 1.000001, z: 1.0000013}
+    - name: ORG-f_index.02.R_end_end
+      parentName: ORG-f_index.02.R_end
+      position: {x: -0, y: 0.00028218114, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-thumb.01.R
+      parentName: ORG-palm.01.R
+      position: {x: 0.00007569721, y: -0.0002556374, z: -0.00009047486}
+      rotation: {x: -0.2978945, y: 0.72947377, z: 0.08633432, w: 0.6096502}
+      scale: {x: 1.0000013, y: 1.0000007, z: 1.0000005}
+    - name: ORG-thumb.02.R
+      parentName: ORG-thumb.01.R
+      position: {x: -3.8184225e-10, y: 0.0003881278, z: -5.5879353e-11}
+      rotation: {x: 0.01359502, y: -0.14264245, z: 0.037969533, w: 0.98895234}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: ORG-thumb.03.R
+      parentName: ORG-thumb.02.R
+      position: {x: 5.5879353e-11, y: 0.00046987904, z: 3.7252902e-11}
+      rotation: {x: 0.029247206, y: 0.09023885, z: 0.013926194, w: 0.9953933}
+      scale: {x: 1.000001, y: 1.0000011, z: 1.000001}
+    - name: ORG-thumb.03.R_end
+      parentName: ORG-thumb.03.R
+      position: {x: -2.7474015e-10, y: 0.00029608535, z: 8.1490726e-12}
+      rotation: {x: -0.00005856154, y: 0.00000003725289, z: -0.00002630054, w: 1}
+      scale: {x: 0.99999917, y: 0.99999887, z: 0.9999994}
+    - name: ORG-thumb.03.R_end_end
+      parentName: ORG-thumb.03.R_end
+      position: {x: -0, y: 0.00029608834, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-palm.02.R
+      parentName: ORG-hand.R
+      position: {x: -0.00006723558, y: 0.0005796574, z: 0.0000749393}
+      rotation: {x: -0.049145035, y: 0.6763342, z: 0.022766879, w: 0.73460096}
+      scale: {x: 0.9999996, y: 1.0000012, z: 1.0000011}
+    - name: ORG-f_middle.01.R
+      parentName: ORG-palm.02.R
+      position: {x: -0.000008215871, y: 0.00069183856, z: -0.00003649089}
+      rotation: {x: 0.009816614, y: 0.031490758, z: 0.053261258, w: 0.99803567}
+      scale: {x: 1.0000002, y: 1.0000008, z: 1.0000005}
+    - name: ORG-f_middle.02.R
+      parentName: ORG-f_middle.01.R
+      position: {x: -6.7520885e-11, y: 0.0004934972, z: 4.656613e-10}
+      rotation: {x: -0.028065233, y: -0.054821912, z: 0.029707184, w: 0.9976595}
+      scale: {x: 0.9999999, y: 1.000001, z: 1.0000008}
+    - name: ORG-f_middle.02.R_end
+      parentName: ORG-f_middle.02.R
+      position: {x: 7.21775e-11, y: 0.0003219073, z: 9.6624715e-11}
+      rotation: {x: -0.00003775581, y: 0.00000022724265, z: 0.000053002488, w: 1}
+      scale: {x: 1.0000001, y: 0.9999997, z: 1.0000002}
+    - name: ORG-f_middle.02.R_end_end
+      parentName: ORG-f_middle.02.R_end
+      position: {x: -0, y: 0.00032191517, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-palm.03.R
+      parentName: ORG-hand.R
+      position: {x: -0.00001617379, y: 0.0005492791, z: -0.00006845167}
+      rotation: {x: -0.094382, y: 0.618459, z: -0.021236157, w: 0.77983946}
+      scale: {x: 0.9999995, y: 1.0000007, z: 1.0000008}
+    - name: ORG-f_ring.01.R
+      parentName: ORG-palm.03.R
+      position: {x: 0.00000594459, y: 0.0007269903, z: -0.00000027556902}
+      rotation: {x: -0.031456117, y: -0.0060626245, z: 0.06828616, w: 0.9971514}
+      scale: {x: 0.9999997, y: 0.9999993, z: 0.9999991}
+    - name: ORG-f_ring.02.R
+      parentName: ORG-f_ring.01.R
+      position: {x: 1.9790605e-11, y: 0.000448167, z: -2.165325e-10}
+      rotation: {x: 0.038714107, y: -0.018141462, z: -0.00910228, w: 0.99904424}
+      scale: {x: 1.0000001, y: 1.0000006, z: 1.0000004}
+    - name: ORG-f_ring.02.R_end
+      parentName: ORG-f_ring.02.R
+      position: {x: 1.8626451e-11, y: 0.0003180092, z: -3.5506673e-10}
+      rotation: {x: 0.00000011920925, y: -0.00000020675354, z: 0.000000118045094,
+        w: 1}
+      scale: {x: 1.0000002, y: 1, z: 0.9999999}
+    - name: ORG-f_ring.02.R_end_end
+      parentName: ORG-f_ring.02.R_end
+      position: {x: -0, y: 0.00031800984, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-palm.04.R
+      parentName: ORG-hand.R
+      position: {x: 0.000050153765, y: 0.0004995786, z: -0.00020033415}
+      rotation: {x: -0.11551113, y: 0.589346, z: -0.07931736, w: 0.7956363}
+      scale: {x: 0.9999995, y: 1.0000008, z: 1.0000006}
+    - name: ORG-f_pinky.01.R
+      parentName: ORG-palm.04.R
+      position: {x: 0.000006466657, y: 0.0007666811, z: 0.00000628083}
+      rotation: {x: -0.015026274, y: 0.020720286, z: 0.08866416, w: 0.99573267}
+      scale: {x: 1.0000002, y: 1.0000011, z: 1.0000014}
+    - name: ORG-f_pinky.02.R
+      parentName: ORG-f_pinky.01.R
+      position: {x: -3.259629e-11, y: 0.00027876254, z: 2.2235326e-10}
+      rotation: {x: 0.03747442, y: -0.0013347672, z: -0.017358366, w: 0.999146}
+      scale: {x: 0.9999998, y: 1.0000013, z: 1.0000007}
+    - name: ORG-f_pinky.02.R_end
+      parentName: ORG-f_pinky.02.R
+      position: {x: -1.0477379e-10, y: 0.00022592422, z: -1.3737007e-10}
+      rotation: {x: 0.0000027827912, y: -0.0000005541368, z: -0.00008226216, w: 1}
+      scale: {x: 0.99999994, y: 1.0000005, z: 1.0000012}
+    - name: ORG-f_pinky.02.R_end_end
+      parentName: ORG-f_pinky.02.R_end
+      position: {x: -0, y: 0.00022593295, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-pelvis.L
+      parentName: ORG-spine
+      position: {x: -1.1868186e-11, y: 1.6731874e-10, z: -6.0865646e-11}
+      rotation: {x: -0.15245338, y: 0.79333013, z: 0.28550985, w: 0.51562524}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000004}
+    - name: ORG-pelvis.L_end
+      parentName: ORG-pelvis.L
+      position: {x: -3.7252902e-11, y: 0.0020733818, z: 1.5366822e-10}
+      rotation: {x: 0.00000017881393, y: -0, z: -0.000000014901161, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 0.9999999}
+    - name: ORG-pelvis.L_end_end
+      parentName: ORG-pelvis.L_end
+      position: {x: -0, y: 0.0020733827, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-pelvis.R
+      parentName: ORG-spine
+      position: {x: -1.1868186e-11, y: 1.6731874e-10, z: -6.0865646e-11}
+      rotation: {x: 0.152453, y: 0.79333055, z: 0.28550962, w: -0.5156248}
+      scale: {x: 1.000001, y: 1.0000002, z: 1.0000008}
+    - name: ORG-pelvis.R_end
+      parentName: ORG-pelvis.R
+      position: {x: 3.7252902e-11, y: 0.0020733825, z: -1.11758706e-10}
+      rotation: {x: 0.000000044703484, y: 0.0000003874302, z: -0.000000067055225,
+        w: 1}
+      scale: {x: 0.99999976, y: 1, z: 1.0000004}
+    - name: ORG-pelvis.R_end_end
+      parentName: ORG-pelvis.R_end
+      position: {x: -0, y: 0.0020733827, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-thigh.L
+      parentName: ORG-spine
+      position: {x: -0.0009799958, y: 0.00070817285, z: 0.00025940544}
+      rotation: {x: 0.9865162, y: 0.000000029802322, z: -0.000000029802322, w: 0.16366431}
+      scale: {x: 1, y: 0.99999857, z: 1.0000002}
+    - name: ORG-shin.L
+      parentName: ORG-thigh.L
+      position: {x: 1.2545405e-10, y: 0.0053636963, z: 1.0931131e-11}
+      rotation: {x: 0.08754164, y: 0.00000015478653, z: -0.0000000072909634, w: 0.9961609}
+      scale: {x: 1, y: 1.0000011, z: 0.9999988}
+    - name: ORG-foot.L
+      parentName: ORG-shin.L
+      position: {x: -2.0142359e-10, y: 0.0045421487, z: -1.1687745e-10}
+      rotation: {x: -0.5273689, y: 0.000000040613397, z: 0.00000007306049, w: 0.84963644}
+      scale: {x: 0.9999998, y: 1.0000004, z: 0.9999995}
+    - name: ORG-toe.L
+      parentName: ORG-foot.L
+      position: {x: 3.369525e-10, y: 0.0012924587, z: 0.000000015953331}
+      rotation: {x: -0.0000003158854, y: 0.96125054, z: -0.27567646, w: -0.00000013768079}
+      scale: {x: 1.0000011, y: 1.0000005, z: 1.0000007}
+    - name: ORG-toe.L_end
+      parentName: ORG-toe.L
+      position: {x: -1.545974e-11, y: 0.0006719981, z: -4.8145776e-10}
+      rotation: {x: 3.4940672e-15, y: -2.1485383e-10, z: -0.00000007557233, w: 1}
+      scale: {x: 1.0000007, y: 1.0000005, z: 1.0000006}
+    - name: ORG-toe.L_end_end
+      parentName: ORG-toe.L_end
+      position: {x: -0, y: 0.0006719971, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-heel.02.L
+      parentName: ORG-foot.L
+      position: {x: 0.0003800014, y: 0.00019971385, z: 0.00087989366}
+      rotation: {x: -0.6797057, y: 0.6797056, z: -0.19493654, w: -0.19493672}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000001}
+    - name: ORG-heel.02.L_end
+      parentName: ORG-heel.02.L
+      position: {x: -6.8641504e-10, y: 0.00079999905, z: 6.0044344e-11}
+      rotation: {x: 0.000000014901158, y: -0.00000022351736, z: -0.000000089406946,
+        w: 1}
+      scale: {x: 1.0000002, y: 1, z: 1.0000002}
+    - name: ORG-heel.02.L_end_end
+      parentName: ORG-heel.02.L_end
+      position: {x: -0, y: 0.0007999992, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-thigh.R
+      parentName: ORG-spine
+      position: {x: 0.0009799956, y: 0.00070817384, z: 0.0002594058}
+      rotation: {x: 0.9865161, y: 0.000000029802319, z: -0.000000029802319, w: 0.16366427}
+      scale: {x: 1, y: 0.99999815, z: 0.9999999}
+    - name: ORG-shin.R
+      parentName: ORG-thigh.R
+      position: {x: 2.0878988e-11, y: 0.0053636953, z: -2.980929e-10}
+      rotation: {x: 0.0875416, y: 0.00000015478652, z: -0.0000000072909705, w: 0.99616086}
+      scale: {x: 1.0000005, y: 1.0000017, z: 0.9999992}
+    - name: ORG-foot.R
+      parentName: ORG-shin.R
+      position: {x: -2.5084148e-11, y: 0.004542148, z: 3.3368827e-10}
+      rotation: {x: -0.52736866, y: 0.00000016289943, z: 0.000000037629007, w: 0.8496366}
+      scale: {x: 1.0000002, y: 1.0000006, z: 0.9999998}
+    - name: ORG-toe.R
+      parentName: ORG-foot.R
+      position: {x: -9.0691024e-11, y: 0.0012924587, z: 0.000000014754945}
+      rotation: {x: -0.00000025604643, y: 0.9612504, z: -0.2756768, w: -0.00000006113585}
+      scale: {x: 1, y: 1.0000007, z: 1.0000002}
+    - name: ORG-toe.R_end
+      parentName: ORG-toe.R
+      position: {x: 5.963237e-11, y: 0.00067199825, z: -3.63992e-10}
+      rotation: {x: -0.000000029802319, y: -0, z: -0, w: 1}
+      scale: {x: 0.9999995, y: 0.9999998, z: 0.9999997}
+    - name: ORG-toe.R_end_end
+      parentName: ORG-toe.R_end
+      position: {x: -0, y: 0.0006719971, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-heel.02.R
+      parentName: ORG-foot.R
+      position: {x: -0.0003800009, y: 0.00019971564, z: 0.0008798928}
+      rotation: {x: 0.6797059, y: 0.679706, z: -0.19493553, w: 0.1949355}
+      scale: {x: 1.0000008, y: 1.0000001, z: 1.0000002}
+    - name: ORG-heel.02.R_end
+      parentName: ORG-heel.02.R
+      position: {x: 3.2926706e-10, y: 0.0007999992, z: -2.8625025e-10}
+      rotation: {x: 0.00000004470348, y: -0.00000089406956, z: 0.00000008940696, w: 1}
+      scale: {x: 1.0000011, y: 1.0000005, z: 1.0000007}
+    - name: ORG-heel.02.R_end_end
+      parentName: ORG-heel.02.R_end
+      position: {x: -0, y: 0.0007999992, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Cube.001
+      parentName: chabon(Clone)
+      position: {x: -0.0059928894, y: 0.22467345, z: -0.0009384155}
+      rotation: {x: -0.000000081460335, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 3
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
